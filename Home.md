@@ -17,3 +17,5 @@ Based on the data, the program can:
     Predict in how many the return on invest of solar panels is
     Simulate a settlement is with your energy provider
 
+To get started take a look at [https://github.com/Albert634515/EnergyUse/wiki/Getting-started](the getting started page)
+
