@@ -1,13 +1,7 @@
 Menu consist of the following options:
-* File
-
- x Settings
- x Back-Up and restore
- x Import
- x Export
- x Maintenance
-* Graph
-* Reports
+* File: Settings, Back-Up and restore, Import, Export, Maintenance
+* Graph: Usage, compare, rates
+* Reports: Settlement, rates report
 * Info
 
 # File - Settings
