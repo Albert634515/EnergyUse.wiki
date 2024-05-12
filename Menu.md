@@ -12,6 +12,8 @@ Menu consist of the following options:
 ## General
 
 ## Energy types
+Energy types are the base items that are measured. 
+Here you can add or remove energy types and set the colors per energy type as it should be shown in the grahps.
 
 ## Addresses
 
