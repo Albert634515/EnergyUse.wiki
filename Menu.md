@@ -13,10 +13,7 @@ Menu consist of the following options:
 General settings is the option in the application that can be found under 'File - General'.
 Here you can set the general settings like directories, currency languages and colors.
 
-![image](https://github.com/Albert634515/EnergyUse/assets/85439711/3c178c5f-eb04-49e4-96eb-20a2eb9f3b9e)
-
-## General
-General settings regarding the function of the program
+![image](https://github.com/Albert634515/EnergyUse/assets/85439711/2a6b6646-fa36-4d2f-850e-29495c4969a7)
 
 ## Colors and layout
 Set the colors and general layout of the program
