@@ -58,6 +58,7 @@ A pre-defined period is a period range that can be set and later used to easily 
 For some energy types, energy provides calculate a correction for the loss of energy during transport.
 For example, this is done for gas.
 The correct factor set will be used in the calculation of the settlement.
+![image](https://github.com/Albert634515/EnergyUse/assets/85439711/ec22c352-ccb3-4356-9761-5fc95f222d79)
 
 ## Netting
 
