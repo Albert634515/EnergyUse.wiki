@@ -49,16 +49,25 @@ Each registered measurement is connected to a meter.
 ## Cost categories
 
 ## Tariff groups
+Each tariff has a tariff group, to split the different types of cost associated with an energy type.
 
 ## Pre-defined periods
+A pre-defined period is a period range that can be set and later used to easily identify a specific period, like the range for which a specific settlement is. A settlement is the period over which you will pay the energy which you use.
 
 ## Correction factors
+For some energy types, energy provides calculate a correction for the loss of energy during transport.
+For example, this is done for gas.
+The correct factor set will be used in the calculation of the settlement.
 
 ## Netting
 
 ## Vat tariffs
+Vat tariffs like any tariff can vary over time.
+Here you can manage your vat tariffs and set them period.
 
 ## (Calculated) Unit price
 
 ## Payments
+When paying for the energy in parts, these payments can be added here.
+This is then used in the settlement overview, what is left to pay for that particular period.
 
