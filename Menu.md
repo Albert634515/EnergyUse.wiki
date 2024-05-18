@@ -43,7 +43,7 @@ Settings you can set:
 Energy use can be managed for multiple addresses. 
 
 ## Meters
-Each energy use is usually measured by a meter. There can be more than one meter per address, but only one meter van be active at one time.
+Each energy use is usually measured by a meter. There can be more than one meter per address, but only one meter can be active at one time.
 Each registered measurement is connected to a meter.
 
 ## Cost categories
